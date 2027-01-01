@@ -7,6 +7,9 @@ hero:
   name: "Head First C#"
   text: "Song ngữ Anh–Việt"
   tagline: "A Learner's Guide to Real-World Programming with C# and .NET Core"
+  image:
+    src: /figs/cover.webp
+    alt: Head First C# book cover
   actions:
     - theme: brand
       text: Bắt đầu đọc
