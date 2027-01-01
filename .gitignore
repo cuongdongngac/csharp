@@ -8,7 +8,7 @@ site/.vitepress/cache/
 site/.vitepress/dist/
 site/.npm-cache/
 
-# Work directory (raw text, intermediate files — không cần commit)
+# Work directory (raw text, intermediate files)
 _work/
 
 # Source images trích từ PDF — nặng, có thể tái tạo
@@ -17,10 +17,38 @@ source/images/
 # Raw text dumps từ parse-source
 *_raw.txt
 
-# PDF gốc — quá lớn để commit
+# PDF gốc
 source-pdf/*.pdf
 source/*.pdf
 
 # OS
 .DS_Store
 Thumbs.db
+
+# Tooling / scripts — chỉ dùng khi tạo sách, không cần deploy
+_tools/
+NEW-BOOK.ps1
+package.json
+
+# Tài liệu nội bộ — hướng dẫn AI, quy trình dịch
+PROMPT-CHO-AI.md
+MAU-TRANG-SACH.md
+BILINGUAL_BOOK_RULE.md
+gemeral_translate.md
+translate.md
+
+# Template files — đã dùng xong
+site/.vitepress/config.TEMPLATE.mts
+site/.vitepress/data/chapters.TEMPLATE.json
+site/index.TEMPLATE.md
+site/public/manifest.TEMPLATE.webmanifest
+site/public/sw.TEMPLATE.js
+
+# Source markdown gốc (file rất lớn)
+source/*.md
+
+# Cloudflare Pages config (dùng Vercel)
+wrangler.toml
+
+# FIG_CATALOG — công cụ quản lý nội bộ
+FIG_CATALOG.csv
