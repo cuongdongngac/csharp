@@ -1,0 +1,14 @@
+{
+  "name": "Head First C# — Song ngữ Anh–Việt",
+  "short_name": "HF C#",
+  "description": "Hướng dẫn thực tiễn lập trình C# và .NET Core · A Learner's Guide to Real-World Programming",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1a6fb5",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
